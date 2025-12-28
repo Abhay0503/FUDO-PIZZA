@@ -1,0 +1,61 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 2rem;
+  font-weight: bold;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.menu li {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.menu li:hover {
+  color: #ff4d4d;
+}
+
+.rightSide {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.cart {
+  position: relative;
+  cursor: pointer;
+}
+
+.cart span {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: red;
+  color: white;
+  padding: 2px 6px;
+  font-size: 0.8rem;
+  border-radius: 50%;
+}
+
+.cartIcon {
+  width: 30px;
+  height: 30px;
+}
